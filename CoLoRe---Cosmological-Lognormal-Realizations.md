@@ -13,7 +13,7 @@ The code is currently able to generate the following observables:
 
 ## Density field realizations
 CoLoRe currently supports three different algorithms to generate the initial density field:
-* **Lognormal realizations**:
+* **Lognormal realizations**: this method is based on performing a local transformation on a Gaussian density field that makes it positive everywhere. The details are given in [the documentation](../doc/doc.pdf)
 * **1LPT**: first-order Lagrangian perturbation theory
 * **2LPT**: second-order Lagrangian perturbation theory
 
