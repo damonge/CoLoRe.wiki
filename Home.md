@@ -1,3 +1,22 @@
 # CoLoRe - Cosmological Lognormal Realizations
 
 CoLoRe is a massively-paralallel code to generate fast mock observations of a number of cosmological observables based on generating approximate realizations of the matter density field.
+
+# Dependencies and installation
+
+# Capabilities
+## Cosmological observables
+The code is currently able to generate the following observables:
+* Source number counts: angular positions and redshifts (including redshift-space distortions) for a sample of discrete objects defined by a bias function and an average number density
+* Weak galaxy lensing: the sources above can also be provided with ellipticities caused by the gravitational lensing effect of the intervening matter.
+* Intensity mapping: sky maps at different frequencies containing the intensity of a line-emitting species integrated over angular pixels. The species is defined by a rest-frame frequency, a background emission temperature and a bias function.
+* Lensing convergence: sky maps for the lensing convergence for sources at a given redshift (for an arbitrary number of redshifts). Source redshifts beyond the simulation box are supplemented with a random Gaussian realization corresponding to the fluctuations in the matter density for the redshift range not covered by the simulation.
+* Integrated Sachs-Wolfe effect: sky maps for the ISW effect from a given redshift (for an arbitrary number of redshifts). Source redshifts beyond the simulation box are supplemented with a random Gaussian realization corresponding to the fluctuations in the matter density for the redshift range not covered by the simulation.
+
+## Density field realizations
+CoLoRe currently supports three different algorithms to generate the initial density field:
+
+
+# Usage
+
+# Method
