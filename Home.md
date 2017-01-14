@@ -13,9 +13,9 @@ The code is currently able to generate the following observables:
 
 ## Density field realizations
 CoLoRe currently supports three different algorithms to generate the initial density field:
-* **Lognormal realizations**: this method is based on performing a local transformation on a Gaussian density field that makes it positive everywhere. The details are given in [the documentation](../tree/master/doc/doc.pdf)
-* **1LPT**: first-order Lagrangian perturbation theory
-* **2LPT**: second-order Lagrangian perturbation theory
+* **Lognormal realizations**: this method is based on performing a local transformation on a Gaussian density field that makes it positive everywhere. The details are given in section 4.1 of [the documentation](../tree/master/doc/doc.pdf).
+* **1LPT**: first-order Lagrangian perturbation theory. In this case a Gaussian density field is related to the cosmic displacement field to first order in perturbation theory. The displaced tracer particles are then interpolated into a grid to produce a positive density field. Details in section 4.2 of [the documentation](../tree/master/doc/doc.pdf).
+* **2LPT**: second-order Lagrangian perturbation theory. In this case the initial Gaussian field is related to the displacement to second order in perturbation theory. Details in section 4.3 of [the documentation](../tree/master/doc/doc.pdf).
 
 # Usage
 
