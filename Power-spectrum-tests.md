@@ -16,9 +16,20 @@
 * Estimated theoretical power spectra with [LimberJack](https://github.com/damonge/LimberJack), accounting for lognormal transformation, and using non-Limber for l<100.
 * The theory must be corrected (analytically) for several smoothing effects:
  * Simulation resolution.
- * Interpolation into spherical cells.
+ * Interpolation into spherical shells.
  * HealPix resolution.
 * Compared theory and simulations.
 
 ## Results
-<a href="url"><img src="https://github.com/damonge/CoLoRe/blob/w_2lpt/doc/plots/cells.png" align="left" height="48" ></a>
+<img src="https://github.com/damonge/CoLoRe/blob/w_2lpt/doc/plots/cells.png" align="left" height="500" >
+<img src="https://github.com/damonge/CoLoRe/blob/w_2lpt/doc/plots/plot_d0d0.png" align="left" height="350" >
+<img src="https://github.com/damonge/CoLoRe/blob/w_2lpt/doc/plots/plot_d1d1.png" align="left" height="350" >
+<img src="https://github.com/damonge/CoLoRe/blob/w_2lpt/doc/plots/plot_d0d1.png" align="left" height="350" >
+<img src="https://github.com/damonge/CoLoRe/blob/w_2lpt/doc/plots/plot_e0e0.png" align="left" height="350" >
+<img src="https://github.com/damonge/CoLoRe/blob/w_2lpt/doc/plots/plot_d0e0.png" align="left" height="350" >
+<img src="https://github.com/damonge/CoLoRe/blob/w_2lpt/doc/plots/plot_d1e1.png" align="left" height="350" >
+
+## Main resolved issues
+* Accounting for lognormal transformation.
+* Accounting for interpolation into spherical shells.
+* Shot-noise correction.
