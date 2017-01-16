@@ -21,4 +21,4 @@
 * Compared theory and simulations.
 
 ## Results
-![](https://github.com/damonge/CoLoRe/blob/w_2lpt/doc/plots/cells.png)
+![width=2cm](https://github.com/damonge/CoLoRe/blob/w_2lpt/doc/plots/cells.png)
