@@ -25,10 +25,10 @@
 
 |       |       |
 | :---: | :---: |
-| <img src="https://github.com/damonge/CoLoRe/blob/w_2lpt/doc/plots/plot_d0d0.png" align="left" height="300" > | <img src="https://github.com/damonge/CoLoRe/blob/w_2lpt/doc/plots/plot_d0d1.png" align="left" height="300" > |
-| <img src="https://github.com/damonge/CoLoRe/blob/w_2lpt/doc/plots/plot_d0e0.png" align="left" height="300" > | <img src="https://github.com/damonge/CoLoRe/blob/w_2lpt/doc/plots/plot_d0e1.png" align="left" height="300" > |
-| <img src="https://github.com/damonge/CoLoRe/blob/w_2lpt/doc/plots/plot_d1d1.png" align="left" height="300" > | <img src="https://github.com/damonge/CoLoRe/blob/w_2lpt/doc/plots/plot_d1e1.png" align="left" height="300" > |
-| <img src="https://github.com/damonge/CoLoRe/blob/w_2lpt/doc/plots/plot_e0e0.png" align="left" height="300" > | <img src="https://github.com/damonge/CoLoRe/blob/w_2lpt/doc/plots/plot_e1e1.png" align="left" height="300" > |
+| <img src="https://github.com/damonge/CoLoRe/blob/master/doc/plots/plot_d0d0.png" align="left" height="300" > | <img src="https://github.com/damonge/CoLoRe/blob/master/doc/plots/plot_d0d1.png" align="left" height="300" > |
+| <img src="https://github.com/damonge/CoLoRe/blob/master/doc/plots/plot_d0e0.png" align="left" height="300" > | <img src="https://github.com/damonge/CoLoRe/blob/master/doc/plots/plot_d0e1.png" align="left" height="300" > |
+| <img src="https://github.com/damonge/CoLoRe/blob/master/doc/plots/plot_d1d1.png" align="left" height="300" > | <img src="https://github.com/damonge/CoLoRe/blob/master/doc/plots/plot_d1e1.png" align="left" height="300" > |
+| <img src="https://github.com/damonge/CoLoRe/blob/master/doc/plots/plot_e0e0.png" align="left" height="300" > | <img src="https://github.com/damonge/CoLoRe/blob/master/doc/plots/plot_e1e1.png" align="left" height="300" > |
 
 ## Main resolved issues
 * Accounting for lognormal transformation.
