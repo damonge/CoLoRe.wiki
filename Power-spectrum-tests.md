@@ -29,6 +29,8 @@
 <img src="https://github.com/damonge/CoLoRe/blob/w_2lpt/doc/plots/plot_d0e0.png" align="left" height="350" >
 <img src="https://github.com/damonge/CoLoRe/blob/w_2lpt/doc/plots/plot_d1e1.png" align="left" height="350" >
 
+***
+
 ## Main resolved issues
 * Accounting for lognormal transformation.
 * Accounting for interpolation into spherical shells.
