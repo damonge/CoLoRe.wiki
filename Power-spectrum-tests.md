@@ -19,3 +19,6 @@
  * Interpolation into spherical cells.
  * HealPix resolution.
 * Compared theory and simulations.
+
+## Results
+![](https://github.com/damonge/CoLoRe/blob/w_2lpt/doc/plots/cells.png)
