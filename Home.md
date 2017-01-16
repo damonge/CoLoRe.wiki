@@ -1,6 +1,7 @@
 CoLoRe is a massively-paralallel code to generate fast mock observations of a number of cosmological observables based on generating approximate realizations of the matter density field.
 
 # Dependencies and installation
+TO DO
 
 # Capabilities
 ## Cosmological observables
@@ -18,5 +19,7 @@ CoLoRe currently supports three different algorithms to generate the initial den
 * **2LPT**: second-order Lagrangian perturbation theory. In this case the initial Gaussian field is related to the displacement to second order in perturbation theory. Details in section 4.3 of [the documentation](../tree/master/doc/doc.pdf).
 
 # Usage
+TO DO
 
 # Method
+TO DO
