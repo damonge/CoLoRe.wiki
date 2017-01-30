@@ -5,7 +5,7 @@
 * z_max=1.1 (Lbox=4962.7)
 * R_smooth=5 Mpc/h
 * ~7 million objects with positions, redshifts and ellipticities
-![](https://github.com/damonge/CoLoRe/blob/w_2lpt/doc/plots/nz.png)
+![](https://github.com/damonge/CoLoRe/blob/master/doc/plots/nz.png)
 
 ## Analysis
 * Added Gaussian photo-z to sources with \sigma_z=0.03
