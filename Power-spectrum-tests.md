@@ -21,7 +21,7 @@
 * Compared theory and simulations.
 
 ## Results
-<img src="https://github.com/damonge/CoLoRe/blob/w_2lpt/doc/plots/cells.png" align="left" height="500" > 
+<img src="https://github.com/damonge/CoLoRe/blob/master/doc/plots/cells.png" align="left" height="500" > 
 
 |       |       |
 | :---: | :---: |
